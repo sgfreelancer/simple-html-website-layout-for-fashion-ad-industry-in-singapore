@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fashion Ad Agency</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: #000;
+    color: #fff;
+}
+
+nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1521335629791-ce4aec67dd47') no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 60px;
+}
+
+/* Sections */
+section {
+    padding: 60px 50px;
+}
+
+/* Portfolio */
+.portfolio {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.portfolio img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Services */
+.services {
+    display: flex;
+    gap: 20px;
+}
+
+.service-box {
+    flex: 1;
+    padding: 20px;
+    background: #f4f4f4;
+}
+
+/* Contact */
+.contact {
+    background: #000;
+    color: white;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #aaa;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div><strong>SG Fashion Ads</strong></div>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Portfolio</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+    <div>
+        <h1>Fashion Advertising</h1>
+        <p>Elevating Singapore’s Style Industry</p>
+    </div>
+</div>
+
+<!-- About -->
+<section>
+    <h2>About Us</h2>
+    <p>
+        We are a Singapore-based fashion advertising agency specializing in luxury branding,
+        campaign shoots, and digital marketing for modern fashion labels.
+    </p>
+</section>
+
+<!-- Portfolio -->
+<section>
+    <h2>Portfolio</h2>
+    <div class="portfolio">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+        <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38">
+    </div>
+</section>
+
+<!-- Services -->
+<section>
+    <h2>Services</h2>
+    <div class="services">
+        <div class="service-box">
+            <h3>Campaign Shoots</h3>
+            <p>High-end fashion photography and video production.</p>
+        </div>
+        <div class="service-box">
+            <h3>Brand Strategy</h3>
+            <p>Positioning brands for premium markets in Singapore & Asia.</p>
+        </div>
+        <div class="service-box">
+            <h3>Social Media Ads</h3>
+            <p>Targeted campaigns for fashion audiences.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: hello@sgfashionads.com</p>
+    <p>Singapore</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 SG Fashion Ads</p>
+</footer>
+
+</body>
+</html>
